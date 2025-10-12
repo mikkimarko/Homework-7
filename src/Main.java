@@ -46,12 +46,27 @@ public class Main {
             total += total * 0.07;
             total += firstSum;
             month++;
-            if (month % 6 == 0) {
+                System.out.println("Месяц " + month + ": сумма накоплений " + total);
+
+        }
+
+            System.out.println();
+
+        total = 0;
+        month = 0;
+        firstSum = 15000;
+        while (total < 12000000) {
+            total += total * 0.07;
+            total += firstSum;
+            month++;
+            if (month % 6 ==0) {
                 System.out.println("Месяц " + month + ": сумма накоплений " + total);
             }
         }
 
-            System.out.println();
+        System.out.println();
+
+
 
 
 
@@ -71,19 +86,18 @@ public class Main {
 
 
         int friday = 3;
-        while (friday < 31){
-            friday = friday + 7;
+        while (friday <= 31){
             System.out.println("Сегодня пятница " + friday + "-e число. Необходимо подготовить отчет.");
-
+            friday = friday + 7;
         }
 
         System.out.println( );
 
 
-        int curentyear = 2025;
+        int curentYear = 2025;
         int period = 79;
-        int firstYear = curentyear - 200;
-        int lastYear = curentyear + 100;
+        int firstYear = curentYear - 200;
+        int lastYear = curentYear + 100;
         int cometYear = 0;
         while (cometYear <= lastYear) {
             if(cometYear >= firstYear){
